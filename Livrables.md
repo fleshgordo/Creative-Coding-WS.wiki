@@ -1,0 +1,1 @@
+Documentation du projet sous forme du blog ou wiki sur Github.
